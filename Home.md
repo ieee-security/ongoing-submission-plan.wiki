@@ -1,5 +1,6 @@
-# A New, VLDB-like IEEE S&P Submission Process
+# Proposed VLDB-like Process for IEEE S&P
 
+## Draft plan for adopting an ongoing submission model.
 * **[[Philosophy and Motivation|motivation]]**
 * **[[Roles in Program Committee|pc roles]]**
 * **[[Steady-sate Process|steady state submission process]]**
