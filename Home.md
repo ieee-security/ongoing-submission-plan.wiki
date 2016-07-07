@@ -1,5 +1,5 @@
+# A New, VLDB-like IEEE S&P Submission Process
 
-* **[[Home|Home]]**
 * **[[Philosophy and Motivation|motivation]]**
 * **[[Roles in Program Committee|pc roles]]**
 * **[[Steady-sate Process|steady state submission process]]**
