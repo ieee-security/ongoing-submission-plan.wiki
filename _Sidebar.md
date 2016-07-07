@@ -1,4 +1,4 @@
-[[**Home**|Home]]
+**[[Home|Home]]**
 
 [[Philosophy and Motivation|motivation]]
 
