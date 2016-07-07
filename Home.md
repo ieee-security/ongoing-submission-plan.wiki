@@ -1,4 +1,4 @@
-# Proposed VLDB-like Process for IEEE S&P
+# Proposed VLDB-like Process for S&P
 
 ## Draft plan for adopting an ongoing submission model.
 * **[[Philosophy and Motivation|motivation]]**
