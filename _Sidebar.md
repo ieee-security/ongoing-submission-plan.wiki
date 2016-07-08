@@ -4,7 +4,7 @@
 
 [[Roles in Program Committee|pc roles]]
 
-[[Steady-sate Process|steady state submission process]]
+[[Steady-state Process|steady state submission process]]
 
 [[Transition Process|transition process]]
 
