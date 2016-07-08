@@ -46,7 +46,8 @@ A physical PC meeting offers several benefits:
    3. After a few years, we---like other conferences that have adopted a VLDB-like model---can survey quantitative metrics, such as the number of citations that papers are getting, etc., as a proxy for their quality.  
    4. One ongoing metric we will use is based on surveys of the IEEE S&P community, and its perception of the different aspects of concerns, such as the quality of the review process and of the accepted papers.  Our plan is to perform such surveys annually, with the first one being done before the implementation of any changes.
    5. Ultimately, if we decide the new format is not working, then a vote of the business meeting will be held to revert back to the old submission process (or possibly some alternate put forward in the interim).
-1. Will reviewers be able to consistently meet deadlines?
+
+1. **Will reviewers be able to consistently meet deadlines?**
    1. Based on conversations with PETS and VLDB chairs, this hasn't, thus far, been a major issue for them.  They find that while the PC chairs do more "nagging" work, the reviews do generally get done on time, a process that's helped by the fact that the workload is so much lighter for each deadline.  After all, some reviewers will always choose to procrastinate, but if the deadline is two days way, it's still quite feasible to read and review 1-3 papers, whereas at that point, it's impossible to be timely with 15-20.  
 
 1. **How will this impact other security conferences?**
